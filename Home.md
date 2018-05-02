@@ -12,6 +12,20 @@ There's other methods also:
 - `isClosedCaptioningEnabled()`
 - `isSwitchAccessEnabled()`
 
+## Usage hints
+
+Usage hints are read aloud by TalkBack (and made available to other accessibility services). On TalkBack, they're read aloud after the content description for a view. For example, "Log in button... Double tap to activate", where "Double tap to activate" is the usage hint.
+
+These can be customized on Lollipop and above:
+
+```java
+UsageHintsAccessibilityDelegate usageHintsDelegate = new UsageHintsAccessibilityDelegate(getResources())
+usageHintsDelegate.setClickLabel("sign in");
+ViewCompat.setAccessibilityDelegate(logInButton, usageHintsDelegate);
+```
+
+so now it'll say, "Log in button... Double tap to sign in".
+
 ## Custom accessibility actions
 - a wrapper around View actions to facilitate actions via dialog or TalkBack local gestures menu
 
