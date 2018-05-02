@@ -7,6 +7,11 @@ AccessibilityServices services = AccessibilityServices.newInstance(context);
 services.isSpokenFeedbackEnabled();
 ```
 
+There's other methods also:
+
+- `isClosedCaptioningEnabled()`
+- `isSwitchAccessEnabled()`
+
 ## Custom accessibility actions
 - a wrapper around View actions to facilitate actions via dialog or TalkBack local gestures menu
 
