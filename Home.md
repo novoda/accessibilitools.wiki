@@ -1,4 +1,4 @@
-## AccessibilityServices
+## Determine if an accessibility service is running
 - Check if TalkBack (or other spoken feedback accessibility service) is enabled
 - Reports as enabled even if TalkBack is suspended
 
